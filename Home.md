@@ -52,3 +52,6 @@ literals and cast only. Cast is needed for unary operations.
 Calcj is extended by **primj** by adding conditional statements, loops, ternary
 expressions, functions (at this level it is function not method), variables (no
 fields yet), function application and assignments.
+
+To achieve modularity, we break down the features of Java language into smaller
+ones as shown in [[Language\ Modules]].
