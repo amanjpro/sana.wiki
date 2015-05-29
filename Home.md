@@ -54,4 +54,4 @@ expressions, functions (at this level it is function not method), variables (no
 fields yet), function application and assignments.
 
 To achieve modularity, we break down the features of Java language into smaller
-ones as shown in [[Language\ Modules]].
+ones as shown in [[Language Modules]].
