@@ -13,8 +13,8 @@ example:
 package b                      // has no owner
 
 class A {                      // package b is the owner of class A
-  int z;                       // class B is the owner of field z 
-  int m(int x, int y) {        // class B is the owner of method m
+  int z;                       // class A is the owner of field z 
+  int m(int x, int y) {        // class A is the owner of method m
                                // method m is the owner of parameter
                                // x and y
     int z = ...;               // method m is the owner of z
