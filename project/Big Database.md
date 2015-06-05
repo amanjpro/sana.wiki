@@ -18,9 +18,8 @@ class A {                      // package b is the owner of class A
                                // method m is the owner of parameter
                                // x and y
     int z = ...;               // method m is the owner of z
-    for(int i; i ...; ...) {   // the block that for loop defines, is the owner
-                               // of i
-    
+    for(int i; i ...; ...) {   // the block that for loop defines, 
+                               // is the owner of i
     }
   }
 }
