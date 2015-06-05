@@ -10,3 +10,4 @@ to achieve its goal (aka simplicity).
 
 * [[Language Modules]]
 * [[Mutation In Sana]]
+* [[Name Resolution]]
