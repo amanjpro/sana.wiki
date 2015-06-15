@@ -7,11 +7,13 @@ We have broken down features of Java into smaller ones as mentioned here:
   (no *instanceof*), postfix and unary operations, safe casts.
 * **Primj**: contains conditional statements, ternary expressions, while and do
   while loops, for loops, methods, variables, identifiers, and primitive types.
-* **arrayj**: arrays and array access
 * **unstructuredj**: break, continue, switch statements
-* **dynj**: casts, instanceof
+* **immutable**: final fields
+* **ooj**: classes, private, new, static, encapsulation, final
+* **staticj**: static
+* **arrayj**: arrays and array access
 * **robustj**: try-catch-finally, throw, throws, 
-* **ooj**: classes, private, new, static, encapsulation
+* **dynj**: casts, instanceof
 * **abstractj**: abstract methods and classes, interface
 * **modulej**: packages, imports, static imports
 * **ppj**: synchronized, volatile
