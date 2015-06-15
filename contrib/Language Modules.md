@@ -7,7 +7,7 @@ We have broken down features of Java into smaller ones as mentioned here:
   (no *instanceof*), postfix and unary operations, safe casts.
 * **Primj**: contains conditional statements, ternary expressions, while and do
   while loops, for loops, methods, variables, identifiers, and primitive types.
-* **unstructuredj**: break, continue, switch statements
+* **brokenj**: break, continue, labels, switch statements
 * **immutable**: final fields
 * **ooj**: classes, private, new, static, encapsulation, final
 * **staticj**: static
