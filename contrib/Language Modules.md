@@ -8,9 +8,9 @@ We have broken down features of Java into smaller ones as mentioned here:
 * **Primj**: contains conditional statements, ternary expressions, while and do
   while loops, for loops, methods, variables, final variables, 
   identifiers, and primitive types.
-* **brokenj**: break, continue, labels, switch statements
+* **brokenj**: break, continue, labels and switch statements
 * **ooj**: classes, private, new, static, encapsulation, final, select, static,
-  this, super
+  this, super and null
 * **arrayj**: arrays and array access
 * **robustj**: try-catch-finally, throw, throws, 
 * **dynj**: casts, instanceof
