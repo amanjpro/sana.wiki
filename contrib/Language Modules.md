@@ -9,8 +9,7 @@ We have broken down features of Java into smaller ones as mentioned here:
   while loops, for loops, methods, variables, final variables, 
   identifiers, and primitive types.
 * **brokenj**: break, continue, labels, switch statements
-* **ooj**: classes, private, new, static, encapsulation, final
-* **staticj**: static
+* **ooj**: classes, private, new, static, encapsulation, final, select, static
 * **arrayj**: arrays and array access
 * **robustj**: try-catch-finally, throw, throws, 
 * **dynj**: casts, instanceof
